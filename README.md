@@ -1,12 +1,6 @@
 # Real-Time Vehicle Tracking for Smarter Transport Decisions
-### A Novel Multi-Stack Research Strategy — PhD Research Proposal
+### A Novel Multi-Stack Research Strategy 
 
-| | |
-|---|---|
-| **Applicant** | Naga Sri Ram Kochetti · nagasriramkochetti@gmail.com |
-| **Proposed Supervisor** | Dr Hing Yan Tong, Aston University |
-| **Institution** | Aston University — ACAIRA Research Centre |
-| **Date** | March 2026 |
 
 ---
 
