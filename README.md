@@ -1,5 +1,5 @@
 # Real-Time Vehicle Tracking for Smarter Transport Decisions
-### A Novel Multi-Stack Research Strategy 
+### A Novel Multi-Stack Research Strategy -
 
 
 ---
